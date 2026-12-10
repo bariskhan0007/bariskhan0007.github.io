@@ -12,7 +12,7 @@ http://2nd.sm-monirul.top/@sm_iptv_bd/exp.php?id=20711&sm=.m3u8
 https://sliv.tgaadi.workers.dev/ten3hd.m3u8
 
 #EXTINF:-tvg-logo="https://i.ibb.co/sdKwdqzp/Ilt20.png",
-https://cbuzz1.starzplayarabia.com/out/v1/f017da8419e0495784291700c11700a5/index.mpd%7CdrmScheme=clearkey&drmLicense=88108f87e67cd151f9519101fc80c467:7f2ef277964796a9fb76afe361e2344c
+https://stream1.liveland.af/hls/tv/ariana/playlist.m3u8|referer=https://liveland.af/
 
 #EXTINF:-tvg-logo="https://i.ibb.co/ymrY5zYM/FanCode.png",
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd%7CdrmScheme=clearkey&drmLicense=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
@@ -26,6 +26,9 @@ https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapix
 #EXTINF:-tvg-logo="https://i.ibb.co/hR5WT6rz/TensportsHD.png",
 https://live.msnetworks.net/ten-sports/master.m3u8
 
+#EXTINF:-tvg-logo="https://i.ibb.co/q3dMyqdP/TenCricket.png",
+https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
+
 #EXTINF:-tvg-logo="https://i.ibb.co/ZRxknBc2/PtvSports.png",
 https://live.msnetworks.net/ptv-sports/master.m3u8
 
@@ -34,14 +37,14 @@ https://live.msnetworks.net/ptv-sports/master.m3u8
 #EXTINF:-tvg-logo="https://i.postimg.cc/wjQkvRhN/AsportsHD.png",
 https://live.msnetworks.net/a-sports/master.m3u8
 
-#EXTINF:-tvg-logo="https://i.ibb.co/q3dMyqdP/TenCricket.png",
-https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd.m3u8
-
 #EXTINF:-tvg-logo="https://i.ibb.co/mr3KpCTR/SohlSports.png",
 https://stream1.liveland.af/hls/tv/solh-sports/playlist.m3u8|referer=https://liveland.af/
 
 #EXTINF:-tvg-logo="https://i.ibb.co/pj99P0QG/AFSports.png",
 https://stream1.liveland.af/hls/tv/tolo-sport/playlist.m3u8|referer=https://liveland.af/
+
+#EXTINF:-tvg-logo="https://i.ibb.co/xq1sQ41J/AtnTv.png",
+https://stream1.liveland.af/hls/tv/ariana/playlist.m3u8|referer=https://liveland.af/
 
 #EXTINF:-tvg-logo="https://i.ibb.co/9HTVwWVJ/TNT-Sports1.png",
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd%7CdrmScheme=clearkey&drmLicense=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
@@ -58,17 +61,20 @@ https://a96aivottlinear-a.akamaihd.net/OTTB/bom-nitro/live/clients/dash/enc/tdij
 #EXTINF:-tvg-logo="https://i.postimg.cc/2SLsdh8N/SkyCricket.png",
 https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
 
-#EXTINF:-tvg-logo="https://i.ibb.co/xq1sQ41J/AtnTv.png",
-https://stream1.liveland.af/hls/tv/ariana/playlist.m3u8|referer=https://liveland.af/
-
 #EXTINF:-tvg-logo="https://i.ibb.co/3Y9R81cp/Eurosports.png",
 https://wbd.skandha.tv/EuroSport/EuroSport.isml/EuroSports.mpd%7CdrmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5014:6784567890abcfebcd23aa27e4ac2813
 
 #EXTINF:-tvg-logo="https://i.ibb.co/5wLZPx7/EurosportsHD.png", 
 https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/EuroSportsHD.mpd%7CdrmScheme=clearkey&drmLicense=12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814
 
+#EXTINF:-tvg-logo="https://i.ibb.co/4wVdCpCV/Cricbuzz1.png",
+https://cbuzz1.starzplayarabia.com/out/v1/f017da8419e0495784291700c11700a5/index.mpd%7CdrmScheme=clearkey&drmLicense=88108f87e67cd151f9519101fc80c467:7f2ef277964796a9fb76afe361e2344c
+
 #EXTINF:-tvg-logo="https://i.ibb.co/CKRK0RyH/StarzplayCricket2.png",
 https://d1ifzl5cnhi7bu.cloudfront.net/out/v1/45ba30e075ad455a8767d3f33e67ea3d/index.mpd%7CdrmScheme=clearkey&drmLicense=0ae4f162eec3e6f2b580a5bf0f4a64d4:03483335db81cba5bbcf51b6d31196d9
+
+#EXTINF:-tvg-logo="https://i.postimg.cc/XqCVrhhM/DDsports.png",
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 
 #EXTINF:-tvg-logo="https://i.ibb.co/1tk9tnsC/ActionSports1.png",
 https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd%7CdrmScheme=clearkey&drmLicense=2bb7f4489e5f421eb0de90035cffb2bc:96b09b69c638dac184f42910e0095933
@@ -76,17 +82,14 @@ https://ottlive.dishhome.com.np/protected/vVnVkZ4Bnu3lGwDQJxH-/dash/manifest.mpd
 #EXTINF:-tvg-logo="https://i.ibb.co/yBSxKK4F/ActionSports2.png",
 https://ottlive.dishhome.com.np/protected/BlnekZ4Bnu3lGwDQwBL2/dash/manifest.mpd%7CdrmScheme=clearkey&drmLicense=e6136af0960e4fb8b535dd6b1dd307c8:7e73113b6fbcc167612a0b2e58715bd8
 
-#EXTINF:-tvg-logo="https://i.postimg.cc/XqCVrhhM/DDsports.png",
-https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+#EXTINF:-tvg-logo="https://i.postimg.cc/MHPF8Ktq/fighttv.png",
+https://streams2.sofast.tv/ptnr-yupptv/title-FIGHT-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/manifest.m3u8
 
 #EXTINF:-tvg-logo="https://i.ibb.co/SDNJtS7T/PremierSports1.png",
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 
 #EXTINF:-tvg-logo="https://i.ibb.co/WNXKHzFJ/PremierSports2.png",
 https://a204aivottepl-a.akamaihd.net/sin-nitro/live/clients/dash/enc/w34nznx0bz/out/v1/1c6639b9af994c75847def2249302066/cenc.mpd%7CdrmScheme=clearkey&drmLicense=1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-
-#EXTINF:-tvg-logo="https://i.postimg.cc/MHPF8Ktq/fighttv.png",
-https://streams2.sofast.tv/ptnr-yupptv/title-FIGHT-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/manifest.m3u8
 
 #EXTVLCOPT:http-user-agent=Hotstar;in.startv.hotstar/
 #EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
