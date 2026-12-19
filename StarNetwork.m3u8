@@ -1,9 +1,11 @@
 #EXTM3U
 
-#EXTVLCOPT:http-cookie=hdntl=exp=1797465662~acl=%2f*~id=be3e503281e6753c460b113fbce8db5f~data=hdntl~hmac=6e0a805c438e19f027b25235c25228c85d1f6cf467918a872d7c0705ae6f7668
+#EXTVLCOPT:http-cookie=hdntl=exp=1797743934~acl=%2f*~id=5d56780d7b8fa296203c9b074b88826a~data=hdntl~hmac=24dd114d872dcf3c426a7ab4cb3bf47ce5e79ae510116be25731ac3ca3367d04
+
+#EXTHTTP:{"Origin":"https://www.hotstar.com","Referer":"https://www.hotstar.com/"}
 
 #EXTINF:-tvg-logo="https://i.postimg.cc/TPkjQgWB/Star1Digital.png",
-https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd%7CUser-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29&drmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
+https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd%7CdrmScheme=clearkey&drmLicense=e85897bf6e594d698b7c82646c8e0000:d2dda31234ae40538843e871cd4dcc2a
 
 #EXTINF:-tvg-logo="https://i.postimg.cc/Kv465DkN/Star2Digital.png",
 https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd%7CUser-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29&drmScheme=clearkey&drmLicense=14d0c8ee09944c32bafea44a987d0000:74d35f4034b14854bd3ca83dd3aa2fb1
@@ -64,6 +66,8 @@ https://atomicurl.com/Cricbuzzm3u8
 
 #EXTINF:-tvg-logo="https://i.ibb.co/B0WhYSx/WillowTv.png",
 https://atomicurl.com/WillowTvm3u8
+
+https://b0ro.short.gy/IndVsSl.m3u8%7Creferer=Hotstar%3Bin.startv.hotstar/
 
 
 #EXTVLCOPT:http-User-Agent=Hotstar%3Bin.startv.hotstar%2F25.02.24.8.11169+%28Android%2F15%29
